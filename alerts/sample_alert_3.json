@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALERT-003",
+  "timestamp": "2026-04-27T10:05:00Z",
+  "source": "vulnerability_scanner",
+  "cve_id": "CVE-2024-21626",
+  "description": "runc container breakout via leaked file descriptor in /sys/fs/cgroup",
+  "affected_system": "k8s-node-07.internal",
+  "current_status": "open",
+  "priority_hint": "critical"
+}

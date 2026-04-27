@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALERT-005",
+  "timestamp": "2026-04-27T10:30:00Z",
+  "source": "vulnerability_scanner",
+  "cve_id": "CVE-2024-27198",
+  "description": "JetBrains TeamCity authentication bypass via alternate path",
+  "affected_system": "ci-server-02.internal",
+  "current_status": "open",
+  "priority_hint": "high"
+}

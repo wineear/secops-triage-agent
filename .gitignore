@@ -1,0 +1,13 @@
+# Secret files — never commit real API keys
+.env
+.claude/settings.local.json
+
+# Runtime state — the agent populates this during triage
+triage_queue.json
+
+# Output reports — generated each run, not source code
+outputs/
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALERT-004",
+  "timestamp": "2026-04-27T10:18:00Z",
+  "source": "dependency_audit",
+  "cve_id": "CVE-2023-46604",
+  "description": "Apache ActiveMQ RCE via OpenWire protocol deserialization",
+  "affected_system": "msg-broker-01.internal",
+  "current_status": "open",
+  "priority_hint": "critical"
+}

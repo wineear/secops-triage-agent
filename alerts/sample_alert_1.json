@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALERT-001",
+  "timestamp": "2026-04-26T08:15:00Z",
+  "source": "vulnerability_scanner",
+  "cve_id": "CVE-2024-3094",
+  "description": "XZ Utils backdoor — compromised liblzma in xz 5.6.0/5.6.1",
+  "affected_system": "build-server-03.internal",
+  "current_status": "open",
+  "priority_hint": "critical"
+}

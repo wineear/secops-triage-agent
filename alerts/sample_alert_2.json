@@ -1,0 +1,10 @@
+{
+  "alert_id": "ALERT-002",
+  "timestamp": "2026-04-26T09:42:00Z",
+  "source": "dependency_audit",
+  "cve_id": "CVE-2023-44487",
+  "description": "HTTP/2 Rapid Reset — denial of service via stream cancellation",
+  "affected_system": "api-gateway-prod.internal",
+  "current_status": "open",
+  "priority_hint": "high"
+}
